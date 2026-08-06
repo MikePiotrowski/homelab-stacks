@@ -1,17 +1,16 @@
 - Homelab:
     - Dockhand:
-        href: http://localhost:3000
+        href: http://10.0.0.5:3000
         description: Container management
     - NetAlertX:
-        href: http://localhost:20211
+        href: http://10.0.0.5:20211
         description: Network device monitoring
-    - Uptime Kuma:
-        href: http://localhost:30583
-        description: Service status monitoring
-        widget:
-          type: uptimekuma
-          url: http://localhost:30583
-          slug: laptop-homelab
     - nginx-overlord:
-        href: http://localhost:30389
+        href: http://10.0.0.5:30080
         description: Kubernetes test deployment
+    - Grafana:
+        href: http://10.0.0.5:3001
+        description: Metrics dashboards
+    - Prometheus:
+        href: http://10.0.0.5:9090
+        description: Metrics collection

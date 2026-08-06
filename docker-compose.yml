@@ -11,4 +11,4 @@ services:
     environment:
       PUID: 1000
       PGID: 1000
-      HOMEPAGE_ALLOWED_HOSTS: localhost:3005
+      HOMEPAGE_ALLOWED_HOSTS: localhost:3005,10.0.0.5:3005
